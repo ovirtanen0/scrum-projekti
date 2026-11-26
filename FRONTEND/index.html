@@ -15,7 +15,7 @@
         <input type="text" class="searchbar rightside" placeholder="Search...">
     </div><br>
     <center>
-        <table class="tables">
+        <table class="tables" id="tables">
             <h2 class="table-text">Leaderboard</h2>
             <div class="sortleaderboard">
                 <label class="text1">Sort rankings by:</label>
@@ -25,10 +25,10 @@
                 </select><br><br>
                 <label class="text1">Show rankings:</label>
                 <select id="showranks" class="selecte">
-                    <option value="Top 10" selected>Top 10</option>
-                    <option value="Top 25">Top 25</option>
-                    <option value="Top 100">Top 100</option>
-                    <option value="All players">All players</option>
+                    <option id="top_10" value="10" selected>Top 10</option>
+                    <option id="top_25" value="25">25</option>
+                    <option id="top_100" value="100">100</option>
+                    <option id="all" value="ALL">ALL</option>
                 </select>
             </div>
             <tr>
@@ -37,41 +37,6 @@
                 <th class="widetable">Level</th>
                 <th class="widetable">Kills</th>
                 <th class="widetable">Fav. Weapon</th>
-            </tr>
-            <tr>
-                <td>#1</td>
-                <td class="widetable" id="1u">-</td>
-                <td class="widetable" id="1l">-</td>
-                <td class="widetable" id="1k">-</td>
-                <td class="widetable" id="1f">-</td>
-            </tr>
-            <tr>
-                <td>#2</td>
-                <td class="widetable" id="2u">-</td>
-                <td class="widetable" id="2l">-</td>
-                <td class="widetable" id="2k">-</td>
-                <td class="widetable" id="2f">-</td>
-            </tr>
-            <tr>
-                <td>#3</td>
-                <td class="widetable" id="3u">-</td>
-                <td class="widetable" id="3l">-</td>
-                <td class="widetable" id="3k">-</td>
-                <td class="widetable" id="3f">-</td>
-            </tr>
-            <tr>
-                <td>#4</td>
-                <td class="widetable" id="4u">-</td>
-                <td class="widetable" id="4l">-</td>
-                <td class="widetable" id="4k">-</td>
-                <td class="widetable" id="4f">-</td>
-            </tr>
-            <tr>
-                <td>#5</td>
-                <td class="widetable" id="5u">-</td>
-                <td class="widetable" id="5l">-</td>
-                <td class="widetable" id="5k">-</td>
-                <td class="widetable" id="5f">-</td>
             </tr>
         </table>
     </center>

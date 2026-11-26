@@ -3,6 +3,7 @@ const sqlite = require('better-sqlite3');
 const path = require('path');
 const cors = require('cors');
 const bcrypt = require('bcrypt');
+const bodyParser = require('body-parser')
 
 const app = express();
 app.use(cors());
@@ -34,13 +35,6 @@ app.get('/api/players', (req, res) => {
 app.get('/api/lb', (req, res) => {
     const players = db.prepare(
         'SELECT * FROM players ORDER BY kills DESC'
-    ).all();
-    res.json(players);
-});
-
-app.get('/api/mr', (req, res) => {
-    const players = db.prepare(
-        'SELECT COUNT(*) FROM players'
     ).all();
     res.json(players);
 });
