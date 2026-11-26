@@ -2,7 +2,8 @@ const express = require('express');
 const sqlite = require('better-sqlite3');
 const path = require('path');
 const cors = require('cors');
-const bcrypt = require('bcrypt');
+const bcrypt = require('bcrypt')
+
 
 const app = express();
 app.use(cors());
@@ -28,7 +29,6 @@ app.get('/api/players', (req, res) => {
     ).all();
 
     res.json(players);
-
 });
 
 app.get('/api/lb', (req, res) => {
