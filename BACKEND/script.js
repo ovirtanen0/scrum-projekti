@@ -1,3 +1,12 @@
+const searchbar = document.getElementById("searchbar")
+
+searchbar.addEventListener('change', (event) => {
+    const query = encodeURIComponent(searchbar.value.trim())
+    window.location.href = `/${query}`
+})
+
+console.log("test")
+
 async function haku() {
 
     const tietokanta = await fetch('http://localhost:3000/api/lb');
@@ -19,10 +28,6 @@ async function haku() {
 
     const ranking = document.getElementById('all').value;
     console.log(ranking);
-
-    
-
-
 haku();
 
 setInterval(5000, haku);
