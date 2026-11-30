@@ -2,13 +2,9 @@ const express = require('express');
 const sqlite = require('better-sqlite3');
 const path = require('path');
 const cors = require('cors');
-<<<<<<< HEAD
 const bcrypt = require('bcrypt');
 const bodyParser = require('body-parser')
-=======
-const bcrypt = require('bcrypt')
 
->>>>>>> f5a428a80f7330b901f45faa8fe4f1ac9c62d815
 
 const app = express();
 app.use(cors());
@@ -29,14 +25,6 @@ db.exec(`
 `);
 
 app.get('/api/players', (req, res) => {
-    const players = db.prepare(
-        'SELECT * FROM players ORDER BY kills DESC LIMIT 5'
-    ).all();
-
-    res.json(players);
-});
-
-app.get('/api/lb', (req, res) => {
     const players = db.prepare(
         'SELECT * FROM players ORDER BY kills DESC'
     ).all();

@@ -5,16 +5,8 @@ searchbar.addEventListener('change', (event) => {
     window.location.href = `/${query}`
 })
 
-console.log("test")
-
-async function haku() {
-
-    const tietokanta = await fetch('http://localhost:3000/api/lb');
-
-    const pelaajat = await tietokanta.json();
-
+function leaderboardOrganize(pelaajat) {
     const table = document.getElementById('tables');
-
     for (let i = 0; i < 5; i++) {
         const rivi = table.insertRow();
 
@@ -26,8 +18,11 @@ async function haku() {
     }
 }
 
-    const ranking = document.getElementById('all').value;
-    console.log(ranking);
-haku();
 
-setInterval(5000, haku);
+async function haku() {
+    const tietokanta = await fetch('http://localhost:3000/api/players');
+    const pelaajat = await tietokanta.json();
+    leaderboardOrganize(pelaajat);
+}
+
+haku();
