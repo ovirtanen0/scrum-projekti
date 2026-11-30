@@ -2,7 +2,7 @@ const searchbar = document.getElementById("searchbar")
 
 searchbar.addEventListener('change', (event) => {
     const query = encodeURIComponent(searchbar.value.trim())
-    window.location.href = `/${query}`
+    window.location.href = `/SEARCHQUERY/${query}`
 })
 
 function leaderboardOrganize(pelaajat) {
