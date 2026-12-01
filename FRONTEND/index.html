@@ -43,7 +43,7 @@
 
         <!-- Sisäänkirjautumis modal -->
     <div id="id01" class="modal">
-        <form class="modal-content" action="" method="post">
+        <form class="modal-content" id="login-form" method="post">
 
             <span onclick="hideModal()" class="close" title="Close">&times;</span>
 
@@ -70,7 +70,7 @@
 
     <!-- Tilin luonti modal -->
     <div id="id02" class="modal">
-        <form class="modal-content" action="http://localhost:3000/api/register" method="post">
+        <form class="modal-content" id="register-form">
 
             <span onclick="hideModal()" class="close" title="Close">&times;</span>
 
@@ -87,6 +87,7 @@
                 <input type="password" placeholder="Enter Password" name="psw" required="">
 
                 <button type="submit">Sign Up</button>
+                <p id="error" role="alert"></p>
             </div>
 
             <div class="modal-container" style="background-color:#10003c">
@@ -97,6 +98,7 @@
 
     <script src="/BACKEND/script.js"></script>
     <script src="modal_script.js"></script>
+    <script src="register_script.js"></script>
 
 </body>
 </html>
